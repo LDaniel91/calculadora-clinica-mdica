@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculadora Clínica Médica</string>
+    <string name="title">Calculadora Clínica Médica</string>
+    <string name="subtitle">Apoyo clínico offline</string>
+    <string name="patient_data">Datos del paciente</string>
+    <string name="age">Edad (años)</string>
+    <string name="sex">Sexo</string>
+    <string name="male">Masculino</string>
+    <string name="female">Femenino</string>
+    <string name="weight">Peso (kg)</string>
+    <string name="height">Altura (cm)</string>
+    <string name="creatinine">Creatinina sérica (mg/dL)</string>
+    <string name="calculate">CALCULAR</string>
+    <string name="clear">LIMPIAR</string>
+    <string name="results">Resultados</string>
+    <string name="warning">* Esta aplicación es solo para apoyo clínico. No reemplaza el juicio médico profesional.</string>
+</resources>
